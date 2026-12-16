@@ -1,6 +1,14 @@
-# Technical Blog
+# Maleeha Imran: portfolio and blog
 
-A Jekyll technical blog based on [Poole](https://github.com/poole/poole), deployed to GitHub Pages with GitHub Actions.
+A plain Jekyll site deployed to GitHub Pages with GitHub Actions (`.github/workflows/jekyll.yml`).
+
+## Editing
+
+- **Projects:** `_data/projects.yml` (name, url, description)
+- **Profile links (LinkedIn, GitHub, resume):** `links:` in `_config.yml`
+- **Resume:** add the PDF at `assets/resume.pdf`
+- **Posts:** add Markdown files to `_posts/` named `YYYY-MM-DD-title.md` with `layout: post` and `title` front matter
+- **Styles:** `styles.scss` (the only stylesheet)
 
 ## Local development
 
@@ -9,4 +17,4 @@ bundle install
 bundle exec jekyll serve --livereload
 ```
 
-Open <http://localhost:4000>. Add posts to `_posts` using Jekyll's `YYYY-MM-DD-title.md` filename convention.
+Open <http://localhost:4000>.

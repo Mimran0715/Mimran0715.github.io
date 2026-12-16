@@ -1,0 +1,30 @@
+# Projects shown on the Projects page, in this order.
+# Each entry needs: name, url (GitHub repo), description (1–2 sentences).
+
+- name: Drafts
+  url: https://github.com/Mimran0715/drafts-desktop
+  description: A local-first desktop writing app with an AI companion for drafting, revising and searching project notes. Built with Electron, React and TypeScript, with a LangGraph agent, optional RAG over ChromaDB and local Ollama models.
+
+- name: BookDeal
+  url: https://github.com/Mimran0715/bookdeal
+  description: A command-line tool that finds the cheapest reasonable copy of a book or ebook by searching live marketplaces with TinyFish, filtering out audiobooks and summaries, and ranking total prices. Featured on the TinyFish blog.
+
+- name: FlowRunner
+  url: https://github.com/Mimran0715/flowrunner
+  description: An Expo / React Native running app that estimates cadence from the phone's accelerometer and gives real-time haptic cues to speed up or slow down, with local run logging and Python analysis scripts.
+
+- name: Code Docs RAG
+  url: https://github.com/Mimran0715/docs_rag
+  description: Experiments with retrieval techniques on code documentation (the Prometheus docs), using LangChain chunking, Ollama embeddings and ChromaDB, evaluated against 30 generated question-answer pairs.
+
+- name: Drafts Fine-Tune
+  url: https://github.com/Mimran0715/drafts-finetune
+  description: Fine-tunes Llama 3 8B with Unsloth and LoRA on a creative-writing dataset for grounded, physically plausible prose. The model is published on Hugging Face and exported to GGUF for Ollama.
+
+- name: BiteLog
+  url: https://github.com/Mimran0715/bitelog
+  description: An AI food journal where you log meals by sentence or photo, then ask questions about your own logs. Next.js on Vercel with a serverless AWS backend (Lambda, DynamoDB, Cognito) and Google Gemini.
+
+- name: Smart Medication Tracker
+  url: https://github.com/mimran0715   # TODO: set the repo URL
+  description: Full-stack team web app with an analytics dashboard, deployed on GCP and containerized with Docker, with REST APIs backed by a normalized PostgreSQL schema.
