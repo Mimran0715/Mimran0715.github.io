@@ -16,7 +16,7 @@
   description: A command-line tool that finds the cheapest reasonable copy of a book or ebook by searching live marketplaces with TinyFish, filtering out audiobooks and summaries, and ranking total prices.
   featured:
     text: TinyFish blog
-    url:  # TODO: paste the TinyFish article URL here
+    url: "https://www.tinyfish.ai/blog/building-bookdeal-with-tinyfish-from-twelve-tabs-to-one-command"
 
 - name: FlowRunner
   url: https://github.com/Mimran0715/flowrunner
