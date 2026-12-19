@@ -149,6 +149,18 @@ main.wrap { flex: 1; }
 .project:hover .project-name a { text-decoration: underline; text-decoration-thickness: 2px; }
 .project:hover .project-name a span { transform: translate(2px, -2px); }
 .project-desc { margin: 0; color: var(--muted); font-size: 1rem; max-width: 62ch; }
+/* Links inside a description sit above the row-wide title link */
+.project-desc a { position: relative; z-index: 1; }
+
+/* Experience & Education */
+.entry-group { font-size: 1rem; font-weight: 600; margin: 0 0 .25rem; }
+.entry-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+.entry-list:last-child { margin-bottom: 0; }
+.entry { padding: .85rem 0; }
+.entry + .entry { border-top: 1px solid var(--rule); }
+.entry-title { font-family: var(--display); font-size: 1.1rem; font-weight: 600; margin: 0 0 .2rem; }
+.entry-meta { margin: 0 0 .35rem; color: var(--muted); font-size: .95rem; }
+.entry-meta:last-child { margin-bottom: 0; }
 
 /* Skills */
 .skills { margin: 0; display: grid; gap: 1.5rem; }

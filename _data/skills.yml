@@ -10,4 +10,4 @@
   items: [PostgreSQL, SQLite, ChromaDB, Relational Data Modeling, AWS, GCP, Docker, CI/CD, Linux, Git/GitHub]
 
 - group: AI, Testing & Tools
-  items: [PyTorch, LangChain, LangGraph, RAG, Ollama, pytest, unittest, Selenium, Claude Code, GPT Codex]
+  items: [PyTorch, LangChain, LangGraph, RAG, Ollama, pytest, unittest, Selenium, Claude Code, OpenAI Codex]

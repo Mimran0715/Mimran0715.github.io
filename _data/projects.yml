@@ -1,13 +1,22 @@
 # Projects shown on the home page, in this order.
 # Each entry needs: name, url (GitHub repo), description (1–2 sentences).
+# Leave out url for a private repo: the name then shows without a link.
+# Optional featured: { text, url } adds "Featured on the <text>." after the description, linked when url is set.
 
 - name: Drafts
   url: https://github.com/Mimran0715/drafts-desktop
   description: A local-first desktop writing app with an AI companion for drafting, revising and searching project notes. Built with Electron, React and TypeScript, with a LangGraph agent, optional RAG over ChromaDB and local Ollama models.
 
+- name: BiteLog
+  url: https://github.com/Mimran0715/bitelog
+  description: An AI food journal where you log meals by sentence or photo, then ask questions about your own logs. Next.js on Vercel with a serverless AWS backend (Lambda, DynamoDB, Cognito) and Google Gemini.
+
 - name: BookDeal
   url: https://github.com/Mimran0715/bookdeal
-  description: A command-line tool that finds the cheapest reasonable copy of a book or ebook by searching live marketplaces with TinyFish, filtering out audiobooks and summaries, and ranking total prices. Featured on the TinyFish blog.
+  description: A command-line tool that finds the cheapest reasonable copy of a book or ebook by searching live marketplaces with TinyFish, filtering out audiobooks and summaries, and ranking total prices.
+  featured:
+    text: TinyFish blog
+    url:  # TODO: paste the TinyFish article URL here
 
 - name: FlowRunner
   url: https://github.com/Mimran0715/flowrunner
@@ -21,10 +30,6 @@
   url: https://github.com/Mimran0715/drafts-finetune
   description: Fine-tunes Llama 3 8B with Unsloth and LoRA on a creative-writing dataset for grounded, physically plausible prose. The model is published on Hugging Face and exported to GGUF for Ollama.
 
-- name: BiteLog
-  url: https://github.com/Mimran0715/bitelog
-  description: An AI food journal where you log meals by sentence or photo, then ask questions about your own logs. Next.js on Vercel with a serverless AWS backend (Lambda, DynamoDB, Cognito) and Google Gemini.
-
 - name: Smart Medication Tracker
-  url: https://github.com/Mimran0715/smart-medication-tracker
+  # Private repo, so no url.
   description: Full-stack team web app with an analytics dashboard, deployed on GCP and containerized with Docker, with REST APIs backed by a normalized PostgreSQL schema.

@@ -2,6 +2,8 @@
   <a class="nav-home" href="{{ '/' | relative_url }}">MI</a>
   <div class="nav-links">
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+    {% comment %} Blog link hidden for now (the /blog/ page still builds): delete this comment tag and the endcomment tag below to show it again.
     <a href="{{ '/blog/' | relative_url }}"{% if page.url == "/blog/" or page.layout == "post" %} aria-current="page"{% endif %}>Blog</a>
+    {% endcomment %}
   </div>
 </nav>

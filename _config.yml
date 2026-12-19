@@ -14,6 +14,7 @@ author:
 links:
   linkedin: "https://www.linkedin.com/in/maleeha-imran/"
   github: "https://github.com/mimran0715"
+  email:  # TODO: your email address; the Email button shows once this is set
   resume: "/assets/resume.pdf"
 
 plugins:

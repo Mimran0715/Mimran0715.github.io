@@ -1,0 +1,17 @@
+# Experience and education shown on the home page, below Projects, in this order.
+# Each entry needs: title, org, dates. description is optional (one short line).
+
+education:
+  - title: M.S. Computer Science
+    org: Georgia Institute of Technology
+    dates: "2026"
+  - title: B.S. Computer Science
+    org: University of California, Irvine
+    dates: "2020"
+
+# Experience hidden for now: uncomment the lines below to show it again.
+# experience:
+#   - title: Software Developer Intern
+#     org: STEM-Away
+#     dates: May–Aug 2020
+#     description:  # TODO: one-line description
