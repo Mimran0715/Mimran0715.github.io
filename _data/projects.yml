@@ -1,4 +1,4 @@
-# Projects shown on the Projects page, in this order.
+# Projects shown on the home page, in this order.
 # Each entry needs: name, url (GitHub repo), description (1–2 sentences).
 
 - name: Drafts
@@ -26,5 +26,5 @@
   description: An AI food journal where you log meals by sentence or photo, then ask questions about your own logs. Next.js on Vercel with a serverless AWS backend (Lambda, DynamoDB, Cognito) and Google Gemini.
 
 - name: Smart Medication Tracker
-  url: https://github.com/mimran0715   # TODO: set the repo URL
+  url: https://github.com/Mimran0715/smart-medication-tracker
   description: Full-stack team web app with an analytics dashboard, deployed on GCP and containerized with Docker, with REST APIs backed by a normalized PostgreSQL schema.

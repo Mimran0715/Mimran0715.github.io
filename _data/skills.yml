@@ -1,0 +1,13 @@
+# Skills shown on the home page, grouped. Edit freely; groups appear in this order.
+
+- group: Languages
+  items: [Java, Python, TypeScript/JavaScript, C, C++, SQL, HTML, CSS]
+
+- group: Web & Backend
+  items: [React, Next.js, React Native / Expo, Electron, REST APIs, FastAPI, Django]
+
+- group: Data & Cloud
+  items: [PostgreSQL, SQLite, ChromaDB, Relational Data Modeling, AWS, GCP, Docker, CI/CD, Linux, Git/GitHub]
+
+- group: AI, Testing & Tools
+  items: [PyTorch, LangChain, LangGraph, RAG, Ollama, pytest, unittest, Selenium, Claude Code, GPT Codex]
