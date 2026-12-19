@@ -31,5 +31,5 @@
   description: Fine-tunes Llama 3 8B with Unsloth and LoRA on a creative-writing dataset for grounded, physically plausible prose. The model is published on Hugging Face and exported to GGUF for Ollama.
 
 - name: Smart Medication Tracker
-  # Private repo, so no url.
+  url: https://github.com/Mimran0715/smart-medication-tracker
   description: Full-stack team web app with an analytics dashboard, deployed on GCP and containerized with Docker, with REST APIs backed by a normalized PostgreSQL schema.
