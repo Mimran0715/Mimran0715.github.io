@@ -33,3 +33,15 @@
 - name: Smart Medication Tracker
   url: https://github.com/Mimran0715/smart-medication-tracker
   description: Full-stack team web app with an analytics dashboard, deployed on GCP and containerized with Docker, with REST APIs backed by a normalized PostgreSQL schema.
+
+- name: Operating Systems Projects
+  url: https://github.com/Mimran0715/cs143a
+  description: "A set of low-level systems projects in C: a bare-metal x86 kernel with its own page tables, two memory-reporting system calls added to xv6, a Unix shell, and an ELF loader."
+
+- name: Ultrasonic Proximity Indicator
+  # No public repo yet, so no url.
+  description: An Arduino C++ proximity sensor that drives a three-level LED alert, using multi-sample averaging, out-of-range rejection, and an echo timeout for reliable readings.
+
+- name: Program Analysis and Automated Testing Tools
+  # Repo (cs_6340_software_analysis) is private, so no url.
+  description: Static analyses written as LLVM passes in C++, plus fuzzing and symbolic execution, used to find bugs and crashes in C programs.
